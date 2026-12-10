@@ -554,6 +554,116 @@
         min-height: 40vh;
       }
     }
+    /* NUOVA PALETTE VIOLA E GIALLO */
+
+:root {
+  --bg: #21102F;
+  --bg-dark: #170B22;
+  --surface: #301644;
+  --surface-light: #402057;
+  --primary: #542477;
+  --accent: #F4D342;
+  --accent-hover: #FFE36A;
+  --text: #FFF9E8;
+  --text-muted: #D7C9DF;
+}
+
+/* Sfondo generale */
+body {
+  background-color: var(--bg) !important;
+  color: var(--text) !important;
+}
+
+/* Sezioni e contenitori */
+section,
+.card,
+.gallery-item {
+  background-color: var(--surface);
+}
+
+/* Header e navigazione */
+header,
+nav {
+  background-color: rgba(33, 16, 47, 0.96);
+}
+
+/* Titoli e dettagli */
+h1, h2, h3,
+.logo,
+.highlight {
+  color: var(--accent) !important;
+}
+
+/* Link */
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+/* Pulsanti */
+button,
+.btn,
+input[type="submit"] {
+  background-color: var(--accent) !important;
+  color: var(--bg-dark) !important;
+  border-color: var(--accent) !important;
+}
+
+button:hover,
+.btn:hover,
+input[type="submit"]:hover {
+  background-color: var(--accent-hover) !important;
+}
+
+/* Testi secondari */
+p,
+label,
+small {
+  color: var(--text-muted);
+}
+
+/* Campi del modulo contatti */
+input,
+textarea {
+  background-color: var(--surface) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--primary) !important;
+}
+
+input:focus,
+textarea:focus {
+  border-color: var(--accent) !important;
+  outline: none;
+}
+
+/* Linee e separatori */
+hr,
+.divider {
+  border-color: var(--primary);
+}
+
+/* Galleria */
+.gallery-item img {
+  border: 2px solid var(--primary);
+}
+
+.gallery-item:hover img {
+  border-color: var(--accent);
+}
+
+/* Footer */
+footer {
+  background-color: var(--bg-dark);
+  color: var(--text-muted);
+}
+
+/* Sezioni in aggiornamento */
+.coming-soon {
+  color: var(--accent);
+}
   </style>
 </head>
 <body>
