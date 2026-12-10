@@ -46,6 +46,9 @@
     button {
       font-family: inherit;
     }
+    .en {
+      display: none;
+    }
     /* NAVBAR */
     .navbar {
       position: fixed;
@@ -122,10 +125,6 @@
       height: 2px;
       background: var(--text);
       display: block;
-    }
-    /* LINGUE */
-    .en {
-      display: none;
     }
     /* HERO */
     .hero {
@@ -239,7 +238,48 @@
       line-height: 1;
       padding: 7px 12px 0 0;
     }
-    /* GALLERIA: TRE FOTO PER RIGA */
+    /* VIDEO E NEWS */
+    .placeholder-section {
+      min-height: 48vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background:
+        radial-gradient(ellipse at center, rgba(197,139,88,.08), transparent 65%),
+        #101010;
+      border-top: 1px solid var(--border);
+    }
+    .placeholder-content {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .placeholder-content .eyebrow {
+      color: var(--accent);
+      font-size: .75rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+    .placeholder-content h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 6vw, 4rem);
+      font-weight: 500;
+      margin: 12px 0 20px;
+    }
+    .placeholder-message {
+      color: var(--accent-light);
+      font-size: .9rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .placeholder-description {
+      color: var(--muted);
+      margin-top: 15px;
+      font-size: .95rem;
+    }
+    /* GALLERIA */
     .gallery-section {
       background: #101010;
       padding-bottom: 90px;
@@ -294,7 +334,7 @@
       background: var(--accent);
       color: #111;
     }
-    /* LIGHTBOX FOTO */
+    /* LIGHTBOX */
     .lightbox {
       display: none;
       position: fixed;
@@ -510,6 +550,9 @@
         max-width: 96vw;
         max-height: 82vh;
       }
+      .placeholder-section {
+        min-height: 40vh;
+      }
     }
   </style>
 </head>
@@ -526,11 +569,11 @@
         <span class="it">BIOGRAFIA</span>
         <span class="en">BIOGRAPHY</span>
       </a>
-      <a href="video.html">
+      <a href="#video">
         <span class="it">VIDEO</span>
         <span class="en">VIDEOS</span>
       </a>
-      <a href="news.html">
+      <a href="#news">
         <span class="it">NEWS</span>
         <span class="en">NEWS</span>
       </a>
@@ -589,7 +632,6 @@
       <div class="line"></div>
     </div>
     <div class="bio-container">
-      <!-- BIOGRAFIA ITALIANA -->
       <div class="bio it">
         <p>
           Marco Palumbo, Classe 2002. Affascinato dalla musica fin da piccolo, si innamora del basso durante la scuola media e decide di approfondire lo studio
@@ -642,7 +684,6 @@
           Il 2026 è un anno pieno di novità passato a lavorare al suo primo progetto inedito strumentale, dove dà sfogo al rapporto intimo con il proprio strumento musicale e alla sua creatività artistica. Un Ep di 6 brani strumentali dove gioca tra immaginazione ed emozioni, condividendo questo percorso con delle eccellenze musicali del territorio e non, tra cui: Francesco Culiersi, Marco Palmisano, Giuseppe Mangino, Giorgio Distante, Giorgio Lauria, Mylious Johnson.
         </p>
       </div>
-      <!-- ENGLISH BIOGRAPHY -->
       <div class="bio en">
         <p>
           Marco Palumbo, born in 2002. Fascinated by music since childhood, he fell in love with the bass guitar during middle school and decided to deepen his
@@ -692,6 +733,48 @@
         </p>
         <p>
           2026 is a year full of new developments, spent working on his first original instrumental project, through which he explores his intimate relationship with his instrument and his artistic creativity. An EP of six instrumental tracks in which he plays with imagination and emotions, sharing this journey with outstanding musicians from the local area and beyond, including Francesco Culiersi, Marco Palmisano, Giuseppe Mangino, Giorgio Distante, Giorgio Lauria and Mylious Johnson.
+        </p>
+      </div>
+    </div>
+  </section>
+  <!-- VIDEO: IN AGGIORNAMENTO -->
+  <section class="section placeholder-section" id="video">
+    <div class="placeholder-content">
+      <div class="it">
+        <div class="eyebrow">Live · Studio · Performance</div>
+        <h2>Video</h2>
+        <div class="placeholder-message">In aggiornamento</div>
+        <p class="placeholder-description">
+          Presto saranno disponibili nuovi contenuti video.
+        </p>
+      </div>
+      <div class="en">
+        <div class="eyebrow">Live · Studio · Performance</div>
+        <h2>Videos</h2>
+        <div class="placeholder-message">Coming soon</div>
+        <p class="placeholder-description">
+          New video content will be available soon.
+        </p>
+      </div>
+    </div>
+  </section>
+  <!-- NEWS: IN AGGIORNAMENTO -->
+  <section class="section placeholder-section" id="news">
+    <div class="placeholder-content">
+      <div class="it">
+        <div class="eyebrow">Novità · Progetti · Collaborazioni</div>
+        <h2>News</h2>
+        <div class="placeholder-message">In aggiornamento</div>
+        <p class="placeholder-description">
+          Presto saranno disponibili aggiornamenti e novità.
+        </p>
+      </div>
+      <div class="en">
+        <div class="eyebrow">Updates · Projects · Collaborations</div>
+        <h2>News</h2>
+        <div class="placeholder-message">Coming soon</div>
+        <p class="placeholder-description">
+          Updates and news will be available soon.
         </p>
       </div>
     </div>
@@ -755,8 +838,7 @@
     </div>
     <div class="gallery-button-wrap">
       <button class="outline-button" id="toggle-gallery">
-        <span class="it">Mostra tutta la galleria</span>
-        <span class="en">Show full gallery</span>
+        Mostra tutta la galleria
       </button>
     </div>
   </section>
@@ -861,7 +943,7 @@
       try {
         localStorage.setItem('preferred-language', lang);
       } catch (error) {
-        // Il sito continua a funzionare anche se localStorage non è disponibile.
+        // Il sito funziona anche se localStorage non è disponibile.
       }
       updateGalleryButton();
     }
