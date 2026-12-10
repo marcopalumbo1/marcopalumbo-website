@@ -46,8 +46,18 @@
     button {
       font-family: inherit;
     }
-    .en {
-      display: none;
+    /* GESTIONE CORRETTA DELLE LINGUE */
+.en {
+  display: none;
+}
+
+body.lang-en .en {
+  display: revert !important;
+}
+
+body.lang-en .it {
+  display: none !important;
+}
     }
     /* NAVBAR */
     .navbar {
