@@ -1,824 +1,830 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Marco Palumbo - Bassista</title>
-  <style>
-    body {
-  overflow-x: hidden;
-}
-    img, video {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background-color: #FFFFFF;
-      color: #FFFFFF;
-    }
-    header {
-      text-align: center;
-      padding: 2rem 1rem;
-      background: linear-gradient(135deg, #1e1e1e, #111);
-    }
-    header h1 {
-      font-size: 2.5rem;
-    }
-    header p, header a {
-      color: #bbb;
-    }
-   
-   
-    @media (max-width: 768px) {
-  header h1 {
-    font-size: 2rem;
-  }
-}
-
-
-
-    section {
-      max-width: 900px;
-      margin: 2rem auto;
-      padding: 0 1rem;
-    }
-    
-    .container {
-  width: 90%;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 2rem;
-}
-    .bio {
-      text-align: justify; /* Applicato stile giustificato */
-    }
-  </style>
- 
-  
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marco Palumbo | Bassista & Composer</title>
+  <meta name="description" content="Marco Palumbo - Session e Live Bassist, Composer. Scopri la biografia, i video, la galleria e i contatti.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
- 
-  
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
-
-
-
   <style>
-.hero {
-  background-image: url('foto1.jpg'); /* Sostituisci con il percorso corretto */
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  height: 100vh; /* Assicurati che abbia altezza */
-  color: white; /* Se serve contrasto con lo sfondo */
-}
-</style>
-<style>  
-  .galleria {
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 0;
-}
-  .galleria-collassata {
-  max-height: 600px; /* altezza iniziale ridotta */
-  overflow: hidden;
-  transition: max-height 0.5s ease;
-}
-
-.galleria-espansa {
-  max-height: 2000px; /* abbastanza grande per mostrare tutto */
-}
-.galleria-collassata {
-  padding: 4rem 2rem;
-  background: #0d0d0d;
-  color: white;
-  text-align: center;
-}
-
-.galleria-collassata h2 {
-  font-size: 3rem;
-  font-family: 'Poppins', sans-serif; /* come sezione Eventi */
-  font-weight: 700;
-  color: #ff3333;
-  margin-bottom: 3rem;
-}
-
-.masonry-galleria {
-  column-count: 3;
-  column-gap: 0;
-}
-
-.masonry-galleria a {
-  display: inline-block;
-  width: 100%;
-  overflow: hidden;
-}
-
-.masonry-galleria img {
-  width: 100%;
-  height: auto;
-  display: block;
-  transition: transform 0.4s ease, filter 0.3s ease;
-  border-radius: 4px;
-}
-
-.masonry-galleria img:hover {
-  transform: scale(1.05);
-  filter: brightness(1.2);
-}
-
-</style>  
-<style>
-  .hero {
-      position: relative;
-      background-image: url('foto1.jpg'); /* metti il percorso giusto */
-      background-size: cover;
-      background-position: center;
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      color: white;
-      text-align: center;
-      z-index: 1;
+    :root {
+      --background: #090909;
+      --surface: #111111;
+      --surface-light: #191919;
+      --text: #f4f0e9;
+      --muted: #aaa39a;
+      --accent: #c58b58;
+      --accent-light: #e2b78b;
+      --border: rgba(255,255,255,0.10);
     }
-
-    .hero::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0;
-      width: 100%;
-      height: 100%;
-      background-color: rgba(0, 0, 0, 0.4); /* oscuramento */
-      z-index: 1;
-    }
-
-    .hero-content,
-    .social-links,
-    nav {
-      position: relative;
-      z-index: 2;
-    }
-
-    .hero-content h1 {
-      font-size: 3rem;
+    * {
+      box-sizing: border-box;
       margin: 0;
+      padding: 0;
     }
-
-    .hero-content h2 {
-      font-size: 1.5rem;
-      margin-top: 0.5rem;
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
     }
-
-    .social-links {
-      margin: 5px 0;
-    }
-
-    .social-links a {
-      color: white;
-      font-size: 10rem;
-      margin: 0 10px;
-      text-decoration: none;
-      transition: color 0.3s ease;
-    }
-
-    .social-links a:hover {
-      color: #ff3333;
-    }
-  </style>
-  
-</head>
-</style>
-<body>
- <!-- NAVBAR FISSA IN ALTO -->
-<style>
-  .navbar {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 9999;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 2rem;
-    background: rgba(0, 0, 0, 0.6); /* sfondo trasparente */
-    backdrop-filter: blur(10px); /* sfocatura dietro */
-    font-family: 'Poppins', sans-serif;
-  }
-  
-.nav-left {
-  left: 1rem;
-  top: 50%;
-  gap: 1rem; /* distanza tra i loghi */
-  align-items: center;
-}
-
-.nav-center {
-  left: 50%;
-  position: absolute;
-  top: 50%;
-  transform: translate(-50%, -50%);
-  justify-content: center;
-  align-items: center;
-  gap: 1rem; /* distanza tra i loghi */
-}
-
-.nav-center i {
-  font-size: 2rem; /* aumenta questo valore per loghi più grandi */
-}
-  
-.nav-right {
-  margin-right: 3rem;
-  top: 40%;
-  gap: 5rem; /* distanza tra i loghi */
-  align-items: center;
-}
-  .navbar a {
-    color: #fff;
-    text-decoration: none;
-    margin: 0 1rem;
-    font-weight: 500;
-    transition: color 0.3s ease;
-  }
-
-  .navbar a:hover {
-    color: #ff4d4d;
-  }
-
-  .lang-buttons {
-    display: flex;
-    gap: 1rem;
-  }
-
-  .lang-buttons button {
-    background: transparent;
-    border: 1px solid #fff;
-    color: #fff;
-    padding: 0.4rem 0.8rem;
-    border-radius: 4px;
-    cursor: pointer;
-    transition: background 0.3s, color 0.3s;
-  }
-
-  .language-buttons img {
-  width: 32px; /* aumenta la larghezza */
-  height: auto; /* mantiene le proporzioni */
-  }
-  
-  .lang-buttons button:hover {
-    background: #fff;
-    color: #000;
-  }
-
-  body {
-    padding-top: 80px; /* sposta il contenuto sotto la navbar */
-  }
-
-  @media (max-width: 600px) {
-    .navbar {
-      flex-direction: column;
-      align-items: flex-start;
-    }
-    .lang-buttons {
-      margin-top: 0.5rem;
-    }
-  }
-</style>
-
-
-  
-<style>
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-}
-
-/* NAVBAR BASE */
-.navbar {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 0.5rem 1rem;
-  background-color: black;
-  color: white;
-  position: sticky;
-  top: 0;
-  z-index: 1000;
-}
-
-/* Parti della navbar */
-.nav-left, .nav-center, .nav-right {
-  display: flex;
-  align-items: center;
-}
-
-/* SOCIAL CENTER */
-.nav-center a {
-  color: white;
-  font-size: 1.4rem;
-  margin: 0 0.5rem;
-  text-decoration: none;
-}
-
-/* BANDIERE */
-.nav-right img {
-  width: 28px;
-  height: auto;
-  margin: 0 0.3rem;
-  cursor: pointer;
-}
-
-/* HAMBURGER */
-.hamburger {
-  display: flex;
-  flex-direction: column;
-  cursor: pointer;
-}
-
-.hamburger span {
-  background: white;
-  height: 3px;
-  width: 25px;
-  margin: 4px 0;
-  border-radius: 5px;
-}
-
-/* MENU A TENDINA */
-.nav-menu {
-  display: none;
-  flex-direction: column;
-  background-color: black;
-  position: absolute;
-  top: 60px; /* distanza sotto navbar */
-  left: 0;
-  width: 200px;
-  padding: 1rem;
-}
-
-.nav-menu.show {
-  display: flex;
-}
-
-.nav-menu a {
-  color: white;
-  text-decoration: none;
-  padding: 0.5rem 0;
-  font-size: 1.1rem;
-  border-bottom: 1px solid rgba(255,255,255,0.2);
-}
-
-.nav-menu a:hover {
-  background: rgba(255,255,255,0.1);
-}
-</style>
-</head>
-<body>
-
-<!-- NAVBAR -->
-<nav class="navbar">
-  <!-- Hamburger a sinistra -->
-  <div class="nav-left">
-    <div class="hamburger" id="hamburger">
-      <span></span>
-      <span></span>
-      <span></span>
-    </div>
-  </div>
-
-  <!-- Social al centro -->
-  <div class="nav-center social-links">
-    <a href="https://www.instagram.com/marcopalumbo_bassist/?__pwa=1" target="_blank"><i class="fab fa-instagram"></i></a>
-    <a href="https://open.spotify.com/artist/tuoid" target="_blank"><i class="fab fa-spotify"></i></a>
-    <a href="https://www.facebook.com/share/171kXUTf8L/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook"></i></a>
-  </div>
-  
-  <!-- Pulsanti a destra -->
-<div class="nav-right">
-  <div class="lang-buttons">
-    <button onclick="showLanguage('it')">🇮🇹</button>
-    <button onclick="showLanguage('en')">🇬🇧</button>
-  </div>
-</div>
-
-<!-- MENU A TENDINA -->
-<div class="nav-menu" id="nav-menu">
-  <a href="index.html">HOME</a>
-  <a href="video.html">VIDEO</a>
-  <a href="news.html">NEWS</a>
-</div>
-
-<script>
-const hamburger = document.getElementById("hamburger");
-const navMenu = document.getElementById("nav-menu");
-
-hamburger.addEventListener("click", () => {
-  navMenu.classList.toggle("show");
-});
-</script>
-
-</body>
-
-</nav>
-
-  
-</header>
-  <!-- HERO SECTION CON SFONDO -->
-<section class="hero">
-  <div class="hero-content">
-    <h1>Marco Palumbo</h1>
-    <div class="it">
-    <h2>Bassista di Sessione/Live | Compositore</h2>
-    </div>
-    <div class="en">
-    <h2>Session/Live Bassist | Composer</h2>
-    </div>
-  </div>
-  
-  
-   </section>
-  
-  <section class="bio">
-    <!-- Versione italiana -->
-    <div class="it">
-      <p>
-        Marco Palumbo, Classe 2002. Affascinato dalla musica fin da piccolo, si innamora del basso durante la scuola media e decide di approfondire lo studio
-        prendendo lezioni di strumento sotto la guida del Maestro Valerio Bruno, in arte Combass, bassista/produttore degli Après La Classe e turnista di fama
-        nazionale e non. Con lui continua gli studi per 4 anni, analizzando tutte le sfaccettature dello strumento e trattando tutti i generi musicali: Pop, Rock,
-        Reggae, Jazz, Blues, Motown ecc.
-      </p>
-      <p>
-        Nel corso degli anni amplia le proprie conoscenze nell’ambito musicale e collabora con numerosi colleghi e formazioni artistiche.
-        Nel 2020 entra a far parte del Locomotive Jazz Festival, con il quale si esibisce in più occasioni, aprendo concerti a numerosi artisti come ad esempio
-        Simona Molinari. Ha la possibilità di viaggiare all’estero ed esibirsi in Francia, conoscere artisti ed ampliare il proprio bagaglio culturale.
-      </p>
-      </p>
-    <p>
-      Nel 2021 partecipa a Battiti Live, andato in onda su Italia1, come bassista di Tancredi. Nello stesso anno, entra a far parte dei Kamafei, gruppo salentino storico che vuole unire la musica popolare agli strumenti moderni. Con loro gira l’Italia esibendosi nelle piazze e partecipa alle annuali tappe del Festival La Notte della Taranta.
-    </p>
-    <p>
-      Entra a far parte dei MamaSka, gruppo ska/reggae/rocksteady, partecipa a Sanremo Rock 2021 esibendosi sul palco dell’Ariston, arrivano 2° su 12.000 band e ricevono il premio come miglior brano radiofonico. Lavora in studio in diverse occasioni. Incide per i MamaSka diverse linee di basso.
-    </p>
-    <p>
-      Nel 2022 partecipa alla presentazione del disco “Sarai Bellissima” di Imperfetto Prossimo, suonando sul palco dei Teatini (LE) in onore a Paolo Borsellino. Per Imperfetto Prossimo registra il basso in “Turbolenta Marea”, brano che riceve dalla FIMMG il premio “Mario Boni”, e in altri brani. Con la band di Imperfetto Prossimo, di cui fa parte, si esibisce aprendo il concerto al Teatro Apollo di Lecce a Franco Simone.
-    </p>
-    <p>
-      Nel 2023 forma i Joaniti, gruppo di ragazzi dall’anima funk/RnB, con i quali suona in numerosi locali ed ha la possibilità di conoscere e suonare con musicisti di livello come Mylious Johnson, batterista di fama internazionale (nella lista delle sue immense collaborazioni troviamo i nomi di P!nk, Destiny’s Child, Mariah Carey, Quincy Jones e artisti italiani come Giorgia, Jovanotti, Ultimo e tanti altri).
-    </p>
-    <p>
-      Prende il ruolo di bassista di Leo Gaballo, promettente ragazzo neretino, per il quale registra diversi brani e si esibisce in teatri e piazze.
-    </p>
-    <p>
-      Nel 2024 diventa bassista ufficiale dell’orchestra Li Ucci Festival, esibendosi in vari eventi itineranti e nel concertone finale.
-    </p>
-    <p>
-      Attualmente frequenta il Conservatorio “Nino Rota” di Monopoli e studia con il Maestro Mario Guarini, musicista con una carriera da invidiare e attuale bassista di Claudio Baglioni.
-    </p>
-    <p>
-      È in continuo sviluppo il suo impegno e lavoro con le numerose formazioni con cui collabora, da quelle inedite alle cover.
-      A fine 2024 registra il musical “Polo Nord”, con oltre venti brani, per Mind Production, che farà il giro di alcuni teatri/cinema italiani.
-    </p>
-    <p>
-      Nel 2025 continua a farsi largo tra i musicisti locali facendosi notare da diversi artisti locali che lo coinvolgono nei propri progetti, come quello inedito di Frank Bramato.
-      Prende parte alla registrazione di “Paradiso Di Notte” della Sottoscritta, in cui è presente anche Mylious Johnson.
-    </p>
-    <p>
-      Oltre all’esperienza e alla carriera live, coltiva la crescita mediatica lavorando molto sui social. Così facendo, inizia a farsi notare da aziende che lo supportano collaborandoci insieme. Tra esse troviamo Moises, nota applicazione a livello mondiale.
-    </p>
-      <!-- Continua con il resto della biografia in italiano -->
-    </div>
-
-    <!-- Versione inglese -->
-    <div class="en" style="display: none;">
-      <p>
-        Marco Palumbo, born in 2002. Fascinated by music since childhood, he fell in love with the bass guitar during middle school and decided to deepen his
-        studies by taking lessons under the guidance of Maestro Valerio Bruno, a.k.a. Combass, bassist/producer of Après La Classe and a renowned session musician.
-        He studied with him for 4 years, analyzing all aspects of the instrument and exploring all musical genres: Pop, Rock, Reggae, Jazz, Blues, Motown, etc.
-      </p>
-      <p>
-        Over the years, he expanded his musical knowledge and collaborated with numerous colleagues and artistic groups.
-        In 2020, he joined the Locomotive Jazz Festival, performing on several occasions and opening concerts for renowned artists such as Simona Molinari.
-        He also had the opportunity to travel abroad and perform in France, meet artists, and broaden his cultural horizons.
-      </p>
-      </p>
-<p>
-In 2021, he participated in Battiti Live, broadcast on Italia1, as Tancredi's bassist. That same year, he joined Kamafei, a historic Salento group that combines folk music with modern instruments. With them, he toured Italy, performing in the squares and participating in the annual stages of the Notte della Taranta Festival.
-
-</p>
-<p>
-He joined MamaSka, a ska/reggae/rocksteady group, and participated in Sanremo Rock 2021, performing on the Ariston stage. They finished second out of 12,000 bands and received the award for best radio song. He worked in the studio on several occasions and recorded several bass lines for MamaSka.
-
-</p>
-<p>
-In 2022, he participated in the presentation of Imperfetto Prossimo's album "Sarai Bellissima," playing on the Teatini stage (LE) in honor of Paolo Borsellino. For Imperfetto Prossimo, he recorded bass on "Turbolenta Marea," a song that received the "Mario Boni" award from the FIMMG, as well as on other tracks. With the Imperfetto Prossimo band, of which he is a member, he performed as the opening act for Franco Simone at the Teatro Apollo in Lecce.
-
-<p>
-In 2023, he formed Joaniti, a group of young people with a funk/R&B soul, with whom he played in numerous venues and had the opportunity to meet and play with top-notch musicians such as Mylious Johnson, the internationally renowned drummer (his extensive list of collaborations includes P!nk, Destiny's Child, Mariah Carey, Quincy Jones, and Italian artists such as Giorgia, Jovanotti, Ultimo, and many others).
-
-<p>
-He took over as bassist for Leo Gaballo, a promising young man from Nereto, for whom he recorded several songs and performed in theaters and squares.
-</p>
-<p>
-In 2024, he became the official bassist of the Li Ucci Festival orchestra, performing at various touring events and in the final concert.
-</p>
-<p>
-He currently attends the "Nino Rota" Conservatory in Monopoli and studies with Maestro Mario Guarini, a musician with an enviable career and Claudio Baglioni's current bassist.
-</p>
-<p>
-His commitment and work with the numerous groups he collaborates with, from original songs to covers, is constantly evolving.
-At the end of 2024, he recorded the musical "Polo Nord," with over twenty songs, for Mind Production, which will tour several Italian theaters and cinemas.
-</p>
-<p>
-In 2025, he continued to make his mark among local musicians, attracting the attention of several local artists who involved him in their projects, such as Frank Bramato's unreleased track.
-He took part in the recording of "Paradiso Di Notte" by the Undersigned, which also featured Mylious Johnson.
-
-</p>
-<p>
-In addition to his experience and live career, he cultivated media growth by working extensively on social media. In doing so, he began to gain the attention of companies that supported him through collaborations. Among them was Moises, a world-renowned app.
-</p>
-</div>
-      <!-- Continua con il resto della biografia in inglese -->
-    </div>
-  </section>
-  </div>
-  <section id="eventi">
-    <div class="it">
-  <h2>EVENTI</h2>
-    </div>
-    <div class="en">
-  <h2>EVENTS</h2>
-    </div>
-  <div class="event-grid">
-    <div class="event-card">
-      <img src="NDT-itinerante2025.jpg" alt="NDT-itinerante2025.jpg">
-      <div class="event-info">
-        <h3>Notte Della Taranta 2025</h3>
-        <p>9 Agosto 2025 — Kamafei a Cutrofiano per la Notte della Taranta</p>
-      </div>
-    </div>
-    <div class="event-card">
-      <img src="liucci2025.jpg" alt="liucci2025.jpg" style="width:100%;"/>
-      <div class="event-info">
-        <h3>LiUcci Festival 2025</h3>
-        <p>6 SETTEMBRE - LiUcci Orkestra a Cutrofiano</p>
-      </div>
-    </div>
-    <div class="event-card">
-      <img src="img/evento3.jpg" alt="Evento 3">
-      <div class="event-info">
-        <h3>Live @ Roma</h3>
-        <p>1 Ottobre 2025 — Special guest e nuove collaborazioni live.</p>
-      </div>
-    </div>
-    <div class="event-card">
-      <img src="img/evento4.jpg" alt="Evento 4">
-      <div class="event-info">
-        <h3>Orchestra Li Ucci</h3>
-        <p>15 Novembre 2025 — Concerto finale a Cutrofiano.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<style>
-#eventi {
-  padding: 4rem 2rem;
-  background: linear-gradient(to bottom, #000, #111);
-  color: white;
-  text-align: center;
-}
-#eventi h2 {
-  font-size: 2.5rem;
-  margin-bottom: 2rem;
-}
-.event-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 2rem;
-}
-.event-card {
-  position: relative;
-  overflow: hidden;
-  border-radius: 15px;
-  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
-  transition: transform 0.3s ease;
-}
-.event-card:hover {
-  transform: scale(1.03);
-}
-.event-card img {
-  width: 100%;
-  display: block;
-  filter: brightness(60%);
-  transition: filter 0.3s;
-}
-.event-card:hover img {
-  filter: brightness(80%);
-}
-.event-info {
-  position: absolute;
-  bottom: 0;
-  padding: 1.5rem;
-  color: white;
-  text-align: left;
-}
-.event-info h3 {
-  margin: 0 0 0.5rem;
-}
-.event-info p {
-  margin: 0;
-  font-size: 0.95rem;
-  opacity: 0.9;
-}
-</style>
-  <header>
-<html lang="it">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  
-  <title>Contatti | Marco Palumbo</title>
-  <style>
     body {
-      font-family: sans-serif;
-      margin: 0;
-      padding: 2rem;
-      background-color: #0d0d0d;
-      color: #FFFFFF;
+      background: var(--background);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      overflow-x: hidden;
+      line-height: 1.7;
     }
-    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
-    form {
-      max-width: 500px;
-      margin-top: 2rem;
-    }
-    nav {
-      text-align: center;
-      margin-top: 1rem;
-    }
-    label {
+    img {
       display: block;
-      margin-top: 1rem;
-      font-weight: bold;
+      max-width: 100%;
     }
-    input, textarea {
-      width: 100%;
-      padding: 0.6rem;
-      margin-top: 0.2rem;
-      border: 1px solid #ccc;
-      border-radius: 6px;
-      font-size: 1rem;
+    a {
+      color: inherit;
+      text-decoration: none;
     }
     button {
-      margin-top: 1.5rem;
-      padding: 0.8rem 1.5rem;
-      background: black;
-      color: white;
-      border: none;
-      border-radius: 6px;
+      font-family: inherit;
+    }
+    /* NAVBAR */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 76px;
+      padding: 0 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(9,9,9,0.88);
+      backdrop-filter: blur(15px);
+      border-bottom: 1px solid var(--border);
+      z-index: 1000;
+    }
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      letter-spacing: 1px;
+      font-weight: 600;
+    }
+    .logo span {
+      color: var(--accent);
+    }
+    .nav-center {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+    .nav-center a {
+      color: var(--muted);
+      font-size: 1.15rem;
+      transition: color .3s;
+    }
+    .nav-center a:hover {
+      color: var(--accent);
+    }
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .lang-buttons {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-buttons button {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 7px 11px;
+      border-radius: 4px;
       cursor: pointer;
+      transition: .3s;
     }
-    .lang-toggle {
-      margin-bottom: 2rem;
+    .lang-buttons button.active,
+    .lang-buttons button:hover {
+      color: var(--accent-light);
+      border-color: var(--accent);
+      background: rgba(197,139,88,.10);
     }
-    .lang-toggle button {
-      margin-right: 1rem;
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 6px;
+      cursor: pointer;
+      padding: 8px;
+    }
+    .hamburger span {
+      width: 25px;
+      height: 2px;
+      background: var(--text);
+      display: block;
+    }
+    /* HERO */
+    .hero {
+      min-height: 100svh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background-image:
+        linear-gradient(to bottom, rgba(0,0,0,.35), rgba(0,0,0,.45) 50%, #090909 100%),
+        url('foto1.jpg');
+      background-size: cover;
+      background-position: center;
+      padding: 120px 20px 90px;
+    }
+    .hero-content {
+      max-width: 900px;
+      position: relative;
+      z-index: 2;
+      animation: fadeUp 1.2s ease both;
+    }
+    .hero-kicker {
+      color: var(--accent-light);
+      text-transform: uppercase;
+      letter-spacing: 5px;
+      font-size: .75rem;
+      font-weight: 600;
+      margin-bottom: 25px;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3.2rem, 9vw, 7rem);
+      line-height: 1.05;
+      font-weight: 500;
+      letter-spacing: -2px;
+    }
+    .hero h2 {
+      font-size: clamp(.95rem, 2vw, 1.3rem);
+      font-weight: 400;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: #e3ded7;
+      margin-top: 25px;
+    }
+    .hero-line {
+      width: 65px;
+      height: 2px;
+      background: var(--accent);
+      margin: 35px auto;
+    }
+    .hero-bottom {
+      position: absolute;
+      bottom: 35px;
+      left: 0;
+      right: 0;
+      color: rgba(255,255,255,.55);
+      font-size: .7rem;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+    }
+    /* COMMON SECTIONS */
+    .section {
+      padding: 110px 7%;
+    }
+    .section-heading {
+      text-align: center;
+      margin-bottom: 65px;
+    }
+    .section-heading .eyebrow {
+      color: var(--accent);
+      font-size: .75rem;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+    .section-heading h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 500;
+      margin-top: 10px;
+    }
+    .section-heading .line {
+      width: 50px;
+      height: 2px;
+      background: var(--accent);
+      margin: 25px auto 0;
+    }
+    /* BIOGRAPHY */
+    .bio-section {
+      background: var(--background);
+    }
+    .bio-container {
+      max-width: 950px;
+      margin: 0 auto;
+    }
+    .bio {
+      color: #c7c1b9;
+      font-size: 1rem;
+      line-height: 2;
+      text-align: left;
+    }
+    .bio p {
+      margin-bottom: 25px;
+    }
+    .bio p:first-child::first-letter {
+      font-family: 'Playfair Display', serif;
+      color: var(--accent);
+      font-size: 3.5rem;
+      float: left;
+      line-height: 1;
+      padding: 7px 12px 0 0;
+    }
+    /* GALLERY */
+    .gallery-section {
+      background: #101010;
+      padding-bottom: 90px;
+    }
+    .gallery-grid {
+      max-width: 1400px;
+      margin: 0 auto;
+      columns: 3;
+      column-gap: 12px;
+    }
+    .gallery-item {
+      display: block;
+      margin-bottom: 12px;
+      overflow: hidden;
+      position: relative;
+      break-inside: avoid;
+      background: #222;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: auto;
+      transition: transform .6s ease, filter .6s ease;
+      filter: brightness(.88);
+    }
+    .gallery-item:hover img {
+      transform: scale(1.045);
+      filter: brightness(1.08);
+    }
+    .gallery-button-wrap {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .outline-button {
+      display: inline-block;
+      background: transparent;
+      color: var(--accent-light);
+      border: 1px solid var(--accent);
+      padding: 13px 30px;
+      font-size: .8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: .3s;
+    }
+    .outline-button:hover {
+      background: var(--accent);
+      color: #111;
+    }
+    .gallery-collapsed .gallery-item:nth-child(n+7) {
+      display: none;
+    }
+    /* CONTACTS */
+    .contact-section {
+      background:
+        radial-gradient(ellipse at top, rgba(197,139,88,.09), transparent 60%),
+        #090909;
+    }
+    .contact-container {
+      max-width: 750px;
+      margin: 0 auto;
+      text-align: center;
+    }
+    .contact-intro {
+      color: var(--muted);
+      margin-bottom: 40px;
+      font-size: 1.05rem;
+    }
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      text-align: left;
+    }
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 16px 18px;
+      background: #151515;
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 3px;
+      font-family: inherit;
+      font-size: .95rem;
+      outline: none;
+      transition: border-color .3s;
+    }
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      border-color: var(--accent);
+    }
+    .contact-form textarea {
+      resize: vertical;
+      min-height: 160px;
+    }
+    .contact-form button {
+      align-self: center;
+      min-width: 180px;
+      margin-top: 10px;
+      padding: 15px 25px;
+      background: var(--accent);
+      color: #111;
+      border: none;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: .3s;
+    }
+    .contact-form button:hover {
+      background: var(--accent-light);
+      transform: translateY(-2px);
+    }
+    .contact-email {
+      margin-top: 35px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+    .contact-email a {
+      color: var(--accent-light);
+    }
+    /* FOOTER */
+    footer {
+      background: #050505;
+      border-top: 1px solid var(--border);
+      padding: 35px 7%;
+      text-align: center;
+      color: #777;
+      font-size: .8rem;
+    }
+    .footer-socials {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      margin-bottom: 20px;
+    }
+    .footer-socials a {
+      font-size: 1.2rem;
+      color: var(--muted);
+      transition: color .3s;
+    }
+    .footer-socials a:hover {
+      color: var(--accent);
+    }
+    /* ANIMATIONS */
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    /* MOBILE */
+    @media (max-width: 850px) {
+      .navbar {
+        padding: 0 5%;
+      }
+      .hamburger {
+        display: flex;
+      }
+      .nav-center {
+        position: absolute;
+        top: 76px;
+        left: 0;
+        right: 0;
+        background: rgba(9,9,9,.97);
+        padding: 25px;
+        justify-content: center;
+        border-bottom: 1px solid var(--border);
+        display: none;
+      }
+      .nav-center.show {
+        display: flex;
+      }
+      .gallery-grid {
+        columns: 2;
+      }
+      .section {
+        padding: 85px 6%;
+      }
+    }
+    @media (max-width: 550px) {
+      .navbar {
+        height: 68px;
+      }
+      .nav-center {
+        top: 68px;
+      }
+      .logo {
+        font-size: 1.1rem;
+      }
+      .lang-buttons button {
+        padding: 6px 8px;
+        font-size: .8rem;
+      }
+      .hero {
+        min-height: 90svh;
+        background-position: 55% center;
+      }
+      .hero h1 {
+        letter-spacing: -1px;
+      }
+      .hero h2 {
+        letter-spacing: 1.5px;
+        line-height: 1.8;
+      }
+      .hero-kicker {
+        letter-spacing: 3px;
+      }
+      .gallery-grid {
+        columns: 1;
+      }
+      .gallery-item {
+        margin-bottom: 10px;
+      }
+      .bio {
+        font-size: .95rem;
+        line-height: 1.85;
+      }
+      .section-heading {
+        margin-bottom: 45px;
+      }
     }
   </style>
- 
-
-    
-  <!-- GALLERIA SECTION -->
-<section id="galleria" class="galleria-collassata">
-  <div class="it">
-  <h2 id="gallery-title">GALLERIA</h2>
-  </div>
-  <div class="en">
-  <h2 id="gallery-title">GALLERY</h2>
-  </div>
-
-  <div class="masonry-galleria">
-    <!-- 14 immagini -->
-    <img src="foto1.jpg" alt="foto1"></a>
-    <img src="2024-10-21 18.26.36.jpg" alt="foto2"></a>
-    <img src="619d56de-abec-4a14-90d2-888a3cc9336d.JPG" alt="foto3"></a>
-    <img src="66eae4b8-cf92-4c0e-909d-d7419d70266f.jpg" alt="foto4"></a>
-    <img src="2024-10-22 18.22.23.jpg" alt="foto5"></a>
-    <img src="1000093043.JPG" alt="foto6"></a>
-    <img src="1000081195.JPG" alt="foto7"></a>
-    <img src="1000092448.JPG" alt="foto8"></a>
-    <img src="IMG_4099.JPG" alt="foto9"></a>
-    <img src="1000087410.JPG" alt="foto10"></a>
-    <img src="Immagine sfondo.JPG" alt="foto11"></a>
-    <img src="1000102750.JPG" alt="foto12"></a>
-    <img src="1000085616.JPG" alt="foto13"></a>
-    <img src="1000102728.JPG" alt="foto14"></a>
-  </div>
-</section>
-
-  <button id="toggle-galleria">Mostra tutta la galleria</button>
-
-  </div>
-</section>
-
-<section style="display: flex; justify-content: center; align-items: center; min-height: 100vh; background-color: #121212; padding: 2rem;">
-  <div style="width: 100%; max-width: 600px; background: #1e1e1e; padding: 2rem; border-radius: 12px; box-shadow: 0 0 30px rgba(0,0,0,0.3); text-align: center;">
-    
-    <!-- IT -->
-    <div class="it">
-      <h1 style="color: #ff3c38; margin-bottom: 1rem;">Contattami</h1>
-      <p style="margin-bottom: 2rem; font-family: 'Trebuchet MS', sans-serif; font-size: 1.2rem; color: #ffffff; font-weight: 600;">
-        Per Collaborazioni, Sessioni in studio e Live scrivimi qui!
-      </p>
-      <form action="https://formsubmit.co/infopalumboma@gmail.com" method="POST" data-netlify="true" style="display: flex; flex-direction: column; align-items: center;">
-        <input type="hidden" name="form-name" value="contact-it">
-        
-        <input type="text" name="nome" placeholder="Nome" required
-          style="width: 100%; margin-bottom: 1rem; padding: 0.7rem; background: #2a2a2a; color: #fff; border: 1px solid #444; border-radius: 6px;" />
-        
-        <input type="email" name="email" placeholder="Email" required
-          style="width: 100%; margin-bottom: 1rem; padding: 0.7rem; background: #2a2a2a; color: #fff; border: 1px solid #444; border-radius: 6px;" />
-        
-        <textarea name="messaggio" placeholder="Messaggio" rows="6" required
-          style="width: 100%; margin-bottom: 1.5rem; padding: 0.7rem; background: #2a2a2a; color: #fff; border: 1px solid #444; border-radius: 6px;"></textarea>
-        
-        <button type="submit"
-          style="padding: 0.7rem 2rem; background-color: #ff3c38; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: bold;">
-          Invia
-        </button>
-      </form>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="#home" class="logo">MARCO <span>PALUMBO</span></a>
+    <div class="nav-center" id="nav-menu">
+      <a href="#home">
+        <span class="it">HOME</span>
+        <span class="en">HOME</span>
+      </a>
+      <a href="#bio">
+        <span class="it">BIOGRAFIA</span>
+        <span class="en">BIOGRAPHY</span>
+      </a>
+      <a href="video.html">
+        <span class="it">VIDEO</span>
+        <span class="en">VIDEOS</span>
+      </a>
+      <a href="news.html">
+        <span class="it">NEWS</span>
+        <span class="en">NEWS</span>
+      </a>
+      <a href="#gallery">
+        <span class="it">GALLERIA</span>
+        <span class="en">GALLERY</span>
+      </a>
+      <a href="#contact">
+        <span class="it">CONTATTI</span>
+        <span class="en">CONTACT</span>
+      </a>
     </div>
-
-    <!-- EN -->
-    <div class="en" style="display: none;">
-      <h1 style="color: #ff3c38; margin-bottom: 1rem;">Contact Me</h1>
-      <p style="margin-bottom: 2rem; font-family: 'Trebuchet MS', sans-serif; font-size: 1.2rem; color: #ffffff; font-weight: 600;">
-        For Collaboration, Studio Sessions and Live Shows contact me here!
-      </p>
-      <form action="https://formsubmit.co/infopalumboma@gmail.com" method="POST" data-netlify="true" style="display: flex; flex-direction: column; align-items: center;">
-        <input type="hidden" name="form-name" value="contact-en">
-        
-        <input type="text" name="name" placeholder="Name" required
-          style="width: 100%; margin-bottom: 1rem; padding: 0.7rem; background: #2a2a2a; color: #fff; border: 1px solid #444; border-radius: 6px;" />
-        
-        <input type="email" name="email" placeholder="Email" required
-          style="width: 100%; margin-bottom: 1rem; padding: 0.7rem; background: #2a2a2a; color: #fff; border: 1px solid #444; border-radius: 6px;" />
-        
-        <textarea name="message" placeholder="Message" rows="6" required
-          style="width: 100%; margin-bottom: 1.5rem; padding: 0.7rem; background: #2a2a2a; color: #fff; border: 1px solid #444; border-radius: 6px;"></textarea>
-        
-        <button type="submit"
-          style="padding: 0.7rem 2rem; background-color: #ff3c38; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: bold;">
-          Send
-        </button>
-      </form>
+    <div class="nav-right">
+      <div class="lang-buttons">
+        <button id="btn-it" class="active" onclick="showLanguage('it')">IT</button>
+        <button id="btn-en" onclick="showLanguage('en')">EN</button>
+      </div>
+      <div class="hamburger" id="hamburger" aria-label="Apri menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
     </div>
-
-  </div>
-</section>
-
-
- </div>
-
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
-
-
-<script>
-  function showLanguage(lang) {
-    const itElements = document.querySelectorAll('.it');
-    const enElements = document.querySelectorAll('.en');
-
-    if (lang === 'it') {
-      itElements.forEach(el => el.style.display = 'block');
-      enElements.forEach(el => el.style.display = 'none');
-    } else {
-      itElements.forEach(el => el.style.display = 'none');
-      enElements.forEach(el => el.style.display = 'block');
-    }
-  }
-  window.onload = () => showLanguage('it');
-</script>
-
-  <script>
-    const galleria = document.getElementById("galleria");
-const toggleBtn = document.getElementById("toggle-galleria");
-
-toggleBtn.addEventListener("click", () => {
-  galleria.classList.toggle("galleria-espansa");
-  if (galleria.classList.contains("galleria-espansa")) {
-    toggleBtn.textContent = "Riduci galleria";
-  } else {
-    toggleBtn.textContent = "Mostra tutta la galleria";
-  }
-});
-  </script>
-  
-
-    &copy; 2025 Marco Palumbo. Tutti i diritti riservati.
+  </nav>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-kicker">
+        Bass Player · Composer · Musician
+      </div>
+      <h1>Marco Palumbo</h1>
+      <div class="hero-line"></div>
+      <div class="it">
+        <h2>Bassista di Sessione / Live | Compositore</h2>
+      </div>
+      <div class="en">
+        <h2>Session / Live Bassist | Composer</h2>
+      </div>
+    </div>
+    <div class="hero-bottom">
+      <span class="it">Scorri per scoprire</span>
+      <span class="en">Scroll to discover</span>
+    </div>
+  </section>
+  <!-- BIOGRAFIA -->
+  <section class="section bio-section" id="bio">
+    <div class="section-heading">
+      <div class="it">
+        <div class="eyebrow">Il mio percorso</div>
+        <h2>Biografia</h2>
+      </div>
+      <div class="en">
+        <div class="eyebrow">My journey</div>
+        <h2>Biography</h2>
+      </div>
+      <div class="line"></div>
+    </div>
+    <div class="bio-container">
+      <!-- ITALIANO -->
+      <div class="bio it">
+        <p>
+          Marco Palumbo, Classe 2002. Affascinato dalla musica fin da piccolo, si innamora del basso durante la scuola media e decide di approfondire lo studio
+          prendendo lezioni di strumento sotto la guida del Maestro Valerio Bruno, in arte Combass, bassista/produttore degli Après La Classe e turnista di fama
+          nazionale e non. Con lui continua gli studi per 4 anni, analizzando tutte le sfaccettature dello strumento e trattando tutti i generi musicali: Pop, Rock,
+          Reggae, Jazz, Blues, Motown ecc.
+        </p>
+        <p>
+          Nel corso degli anni amplia le proprie conoscenze nell’ambito musicale e collabora con numerosi colleghi e formazioni artistiche.
+          Nel 2020 entra a far parte del Locomotive Jazz Festival, con il quale si esibisce in più occasioni, aprendo concerti a numerosi artisti come ad esempio
+          Simona Molinari. Ha la possibilità di viaggiare all’estero ed esibirsi in Francia, conoscere artisti ed ampliare il proprio bagaglio culturale.
+        </p>
+        <p>
+          Nel 2021 partecipa a Battiti Live, andato in onda su Italia1, come bassista di Tancredi. Nello stesso anno, entra a far parte dei Kamafei, gruppo salentino storico che vuole unire la musica popolare agli strumenti moderni. Con loro gira l’Italia esibendosi nelle piazze e partecipa alle annuali tappe del Festival La Notte della Taranta.
+        </p>
+        <p>
+          Entra a far parte dei MamaSka, gruppo ska/reggae/rocksteady, partecipa a Sanremo Rock 2021 esibendosi sul palco dell’Ariston, arrivano 2° su 12.000 band e ricevono il premio come miglior brano radiofonico. Lavora in studio in diverse occasioni. Incide per i MamaSka diverse linee di basso.
+        </p>
+        <p>
+          Nel 2022 partecipa alla presentazione del disco “Sarai Bellissima” di Imperfetto Prossimo, suonando sul palco dei Teatini (LE) in onore a Paolo Borsellino. Per Imperfetto Prossimo registra il basso in “Turbolenta Marea”, brano che riceve dalla FIMMG il premio “Mario Boni”, e in altri brani. Con la band di Imperfetto Prossimo, di cui fa parte, si esibisce aprendo il concerto al Teatro Apollo di Lecce a Franco Simone.
+        </p>
+        <p>
+          Nel 2023 forma i Joaniti, gruppo di ragazzi dall’anima funk/RnB, con i quali suona in numerosi locali ed ha la possibilità di conoscere e suonare con musicisti di livello come Mylious Johnson, batterista di fama internazionale (nella lista delle sue immense collaborazioni troviamo i nomi di P!nk, Destiny’s Child, Mariah Carey, Quincy Jones e artisti italiani come Giorgia, Jovanotti, Ultimo e tanti altri).
+        </p>
+        <p>
+          Prende il ruolo di bassista di Leo Gaballo, promettente ragazzo neretino, per il quale registra diversi brani e si esibisce in teatri e piazze.
+        </p>
+        <p>
+          Nel 2024 diventa bassista ufficiale dell’orchestra Li Ucci Festival, esibendosi in vari eventi itineranti e nel concertone finale.
+        </p>
+        <p>
+          Attualmente frequenta il Conservatorio “Nino Rota” di Monopoli e studia con il Maestro Mario Guarini, musicista con una carriera da invidiare e attuale bassista di Claudio Baglioni.
+        </p>
+        <p>
+          È in continuo sviluppo il suo impegno e lavoro con le numerose formazioni con cui collabora, da quelle inedite alle cover.
+          A fine 2024 registra il musical “Polo Nord”, con oltre venti brani, per Mind Production, che farà il giro di alcuni teatri/cinema italiani.
+        </p>
+        <p>
+          Nel 2025 continua a farsi largo tra i musicisti locali facendosi notare da diversi artisti locali che lo coinvolgono nei propri progetti, come quello inedito di Frank Bramato.
+          Prende parte alla registrazione di “Paradiso Di Notte” della Sottoscritta, in cui è presente anche Mylious Johnson.
+        </p>
+        <p>
+          Oltre all’esperienza e alla carriera live, coltiva la crescita mediatica lavorando molto sui social. Così facendo, inizia a farsi notare da aziende che lo supportano collaborandoci insieme. Tra esse troviamo Moises, nota applicazione a livello mondiale.
+        </p>
+      </div>
+      <!-- ENGLISH -->
+      <div class="bio en">
+        <p>
+          Marco Palumbo, born in 2002. Fascinated by music since childhood, he fell in love with the bass guitar during middle school and decided to deepen his
+          studies by taking lessons under the guidance of Maestro Valerio Bruno, a.k.a. Combass, bassist/producer of Après La Classe and a renowned session musician.
+          He studied with him for 4 years, analyzing all aspects of the instrument and exploring all musical genres: Pop, Rock, Reggae, Jazz, Blues, Motown, etc.
+        </p>
+        <p>
+          Over the years, he expanded his musical knowledge and collaborated with numerous colleagues and artistic groups.
+          In 2020, he joined the Locomotive Jazz Festival, performing on several occasions and opening concerts for renowned artists such as Simona Molinari.
+          He also had the opportunity to travel abroad and perform in France, meet artists, and broaden his cultural horizons.
+        </p>
+        <p>
+          In 2021, he participated in Battiti Live, broadcast on Italia1, as Tancredi's bassist. That same year, he joined Kamafei, a historic Salento group that combines folk music with modern instruments. With them, he toured Italy, performing in the squares and participating in the annual stages of the Notte della Taranta Festival.
+        </p>
+        <p>
+          He joined MamaSka, a ska/reggae/rocksteady group, and participated in Sanremo Rock 2021, performing on the Ariston stage. They finished second out of 12,000 bands and received the award for best radio song. He worked in the studio on several occasions and recorded several bass lines for MamaSka.
+        </p>
+        <p>
+          In 2022, he participated in the presentation of Imperfetto Prossimo's album "Sarai Bellissima," playing on the Teatini stage (LE) in honor of Paolo Borsellino. For Imperfetto Prossimo, he recorded bass on "Turbolenta Marea," a song that received the "Mario Boni" award from the FIMMG, as well as on other tracks. With the Imperfetto Prossimo band, of which he is a member, he performed as the opening act for Franco Simone at the Teatro Apollo in Lecce.
+        </p>
+        <p>
+          In 2023, he formed Joaniti, a group of young people with a funk/R&B soul, with whom he played in numerous venues and had the opportunity to meet and play with top-notch musicians such as Mylious Johnson, the internationally renowned drummer (his extensive list of collaborations includes P!nk, Destiny's Child, Mariah Carey, Quincy Jones, and Italian artists such as Giorgia, Jovanotti, Ultimo, and many others).
+        </p>
+        <p>
+          He took over as bassist for Leo Gaballo, a promising young man from Nereto, for whom he recorded several songs and performed in theaters and squares.
+        </p>
+        <p>
+          In 2024, he became the official bassist of the Li Ucci Festival orchestra, performing at various touring events and in the final concert.
+        </p>
+        <p>
+          He currently attends the "Nino Rota" Conservatory in Monopoli and studies with Maestro Mario Guarini, a musician with an enviable career and Claudio Baglioni's current bassist.
+        </p>
+        <p>
+          His commitment and work with the numerous groups he collaborates with, from original songs to covers, is constantly evolving.
+          At the end of 2024, he recorded the musical "Polo Nord," with over twenty songs, for Mind Production, which will tour several Italian theaters and cinemas.
+        </p>
+        <p>
+          In 2025, he continued to make his mark among local musicians, attracting the attention of several local artists who involved him in their projects, such as Frank Bramato's unreleased track.
+          He took part in the recording of "Paradiso Di Notte" by the Undersigned, which also featured Mylious Johnson.
+        </p>
+        <p>
+          In addition to his experience and live career, he cultivated media growth by working extensively on social media. In doing so, he began to gain the attention of companies that supported him through collaborations. Among them was Moises, a world-renowned app.
+        </p>
+      </div>
+    </div>
+  </section>
+  <!-- GALLERIA -->
+  <section class="section gallery-section" id="gallery">
+    <div class="section-heading">
+      <div class="it">
+        <div class="eyebrow">Live · Studio · Backstage</div>
+        <h2>Galleria</h2>
+      </div>
+      <div class="en">
+        <div class="eyebrow">Live · Studio · Backstage</div>
+        <h2>Gallery</h2>
+      </div>
+      <div class="line"></div>
+    </div>
+    <div class="gallery-grid gallery-collapsed" id="gallery-grid">
+      <a class="gallery-item" href="foto1.jpg" target="_blank">
+        <img src="foto1.jpg" alt="Marco Palumbo - Bassista">
+      </a>
+      <a class="gallery-item" href="2024-10-21 18.26.36.jpg" target="_blank">
+        <img src="2024-10-21 18.26.36.jpg" alt="Marco Palumbo live">
+      </a>
+      <a class="gallery-item" href="619d56de-abec-4a14-90d2-888a3cc9336d.JPG" target="_blank">
+        <img src="619d56de-abec-4a14-90d2-888a3cc9336d.JPG" alt="Marco Palumbo musicista">
+      </a>
+      <a class="gallery-item" href="66eae4b8-cf92-4c0e-909d-d7419d70266f.jpg" target="_blank">
+        <img src="66eae4b8-cf92-4c0e-909d-d7419d70266f.jpg" alt="Marco Palumbo bass">
+      </a>
+      <a class="gallery-item" href="2024-10-22 18.22.23.jpg" target="_blank">
+        <img src="2024-10-22 18.22.23.jpg" alt="Marco Palumbo concerto">
+      </a>
+      <a class="gallery-item" href="1000093043.JPG" target="_blank">
+        <img src="1000093043.JPG" alt="Marco Palumbo live performance">
+      </a>
+      <a class="gallery-item" href="1000081195.JPG" target="_blank">
+        <img src="1000081195.JPG" alt="Marco Palumbo backstage">
+      </a>
+      <a class="gallery-item" href="1000092448.JPG" target="_blank">
+        <img src="1000092448.JPG" alt="Marco Palumbo bass guitar">
+      </a>
+      <a class="gallery-item" href="IMG_4099.JPG" target="_blank">
+        <img src="IMG_4099.JPG" alt="Marco Palumbo music">
+      </a>
+      <a class="gallery-item" href="1000087410.JPG" target="_blank">
+        <img src="1000087410.JPG" alt="Marco Palumbo on stage">
+      </a>
+      <a class="gallery-item" href="Immagine sfondo.JPG" target="_blank">
+        <img src="Immagine sfondo.JPG" alt="Marco Palumbo">
+      </a>
+      <a class="gallery-item" href="1000102750.JPG" target="_blank">
+        <img src="1000102750.JPG" alt="Marco Palumbo performance">
+      </a>
+      <a class="gallery-item" href="1000085616.JPG" target="_blank">
+        <img src="1000085616.JPG" alt="Marco Palumbo musician">
+      </a>
+      <a class="gallery-item" href="1000102728.JPG" target="_blank">
+        <img src="1000102728.JPG" alt="Marco Palumbo bassist">
+      </a>
+    </div>
+    <div class="gallery-button-wrap">
+      <button class="outline-button" id="toggle-gallery">
+        <span class="it">Mostra tutta la galleria</span>
+        <span class="en">Show full gallery</span>
+      </button>
+    </div>
+  </section>
+  <!-- CONTATTI -->
+  <section class="section contact-section" id="contact">
+    <div class="section-heading">
+      <div class="it">
+        <div class="eyebrow">Parliamo di musica</div>
+        <h2>Contattami</h2>
+      </div>
+      <div class="en">
+        <div class="eyebrow">Let's talk music</div>
+        <h2>Get in touch</h2>
+      </div>
+      <div class="line"></div>
+    </div>
+    <div class="contact-container">
+      <div class="it">
+        <p class="contact-intro">
+          Per collaborazioni, sessioni in studio e live scrivimi qui.
+          Sarò felice di conoscere il tuo progetto.
+        </p>
+      </div>
+      <div class="en">
+        <p class="contact-intro">
+          For collaborations, studio sessions and live shows, get in touch.
+          I'd be happy to hear about your project.
+        </p>
+      </div>
+      <!-- FORM ITALIANO -->
+      <form class="contact-form it"
+            action="https://formsubmit.co/infopalumboma@gmail.com"
+            method="POST">
+        <input type="hidden" name="_subject" value="Nuovo messaggio dal sito - Marco Palumbo">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="nome" placeholder="Nome" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="messaggio" placeholder="Scrivi il tuo messaggio..." required></textarea>
+        <button type="submit">Invia messaggio</button>
+      </form>
+      <!-- FORM INGLESE -->
+      <form class="contact-form en"
+            action="https://formsubmit.co/infopalumboma@gmail.com"
+            method="POST">
+        <input type="hidden" name="_subject" value="New message from Marco Palumbo website">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="message" placeholder="Write your message..." required></textarea>
+        <button type="submit">Send message</button>
+      </form>
+      <div class="contact-email">
+        <span class="it">Oppure scrivimi direttamente:</span>
+        <span class="en">Or email me directly:</span>
+        <br>
+        <a href="mailto:infopalumboma@gmail.com">infopalumboma@gmail.com</a>
+      </div>
+    </div>
+  </section>
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-socials">
+      <a href="https://www.instagram.com/marcopalumbo_bassist/?__pwa=1" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://open.spotify.com/artist/tuoid" target="_blank" rel="noopener noreferrer" aria-label="Spotify">
+        <i class="fab fa-spotify"></i>
+      </a>
+      <a href="https://www.facebook.com/share/171kXUTf8L/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <i class="fab fa-facebook"></i>
+      </a>
+    </div>
+    <p>
+      © <span id="year"></span> Marco Palumbo. 
+      <span class="it">Tutti i diritti riservati.</span>
+      <span class="en">All rights reserved.</span>
+    </p>
   </footer>
+  <!-- JAVASCRIPT -->
+  <script>
+    // LINGUA
+    function showLanguage(lang) {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('.it').forEach(element => {
+        element.style.display = lang === 'it' ? '' : 'none';
+      });
+      document.querySelectorAll('.en').forEach(element => {
+        element.style.display = lang === 'en' ? '' : 'none';
+      });
+      document.getElementById('btn-it').classList.toggle('active', lang === 'it');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      localStorage.setItem('preferred-language', lang);
+    }
+    // MENU MOBILE
+    const hamburger = document.getElementById('hamburger');
+    const navMenu = document.getElementById('nav-menu');
+    hamburger.addEventListener('click', () => {
+      const isOpen = navMenu.classList.toggle('show');
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+    document.querySelectorAll('.nav-center a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('show');
+        hamburger.setAttribute('aria-expanded', 'false');
+      });
+    });
+    // GALLERIA ESPANDIBILE
+    const galleryGrid = document.getElementById('gallery-grid');
+    const galleryButton = document.getElementById('toggle-gallery');
+    galleryButton.addEventListener('click', () => {
+      galleryGrid.classList.toggle('gallery-collapsed');
+      const expanded = !galleryGrid.classList.contains('gallery-collapsed');
+      const lang = document.documentElement.lang;
+      if (lang === 'it') {
+        galleryButton.textContent = expanded ? 'Riduci galleria' : 'Mostra tutta la galleria';
+      } else {
+        galleryButton.textContent = expanded ? 'Show less' : 'Show full gallery';
+      }
+    });
+    // AGGIORNA IL TESTO DEL PULSANTE GALLERIA AL CAMBIO LINGUA
+    const originalShowLanguage = showLanguage;
+    showLanguage = function(lang) {
+      originalShowLanguage(lang);
+      const expanded = !galleryGrid.classList.contains('gallery-collapsed');
+      galleryButton.textContent = lang === 'it'
+        ? (expanded ? 'Riduci galleria' : 'Mostra tutta la galleria')
+        : (expanded ? 'Show less' : 'Show full gallery');
+    };
+    // ANNO AUTOMATICO
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // LINGUA INIZIALE
+    const savedLanguage = localStorage.getItem('preferred-language') || 'it';
+    showLanguage(savedLanguage);
+  </script>
 </body>
 </html>
