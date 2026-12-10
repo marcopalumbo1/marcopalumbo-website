@@ -46,18 +46,12 @@
     button {
       font-family: inherit;
     }
-    /* GESTIONE CORRETTA DELLE LINGUE */
-.en {
-  display: none;
-}
-
-body.lang-en .en {
-  display: revert !important;
-}
-
-body.lang-en .it {
-  display: none !important;
-}
+    /* GESTIONE LINGUE */
+    html[lang="it"] .en {
+      display: none !important;
+    }
+    html[lang="en"] .it {
+      display: none !important;
     }
     /* NAVBAR */
     .navbar {
@@ -571,49 +565,27 @@ body.lang-en .it {
   <nav class="navbar">
     <a href="#home" class="logo">MARCO <span>PALUMBO</span></a>
     <div class="nav-center" id="nav-menu">
-      <a href="#home">
-        <span class="it">HOME</span>
-        <span class="en">HOME</span>
-      </a>
-      <a href="#bio">
-        <span class="it">BIOGRAFIA</span>
-        <span class="en">BIOGRAPHY</span>
-      </a>
-      <a href="#video">
-        <span class="it">VIDEO</span>
-        <span class="en">VIDEOS</span>
-      </a>
-      <a href="#news">
-        <span class="it">NEWS</span>
-        <span class="en">NEWS</span>
-      </a>
-      <a href="#gallery">
-        <span class="it">GALLERIA</span>
-        <span class="en">GALLERY</span>
-      </a>
-      <a href="#contact">
-        <span class="it">CONTATTI</span>
-        <span class="en">CONTACT</span>
-      </a>
+      <a href="#home"><span class="it">HOME</span><span class="en">HOME</span></a>
+      <a href="#bio"><span class="it">BIOGRAFIA</span><span class="en">BIOGRAPHY</span></a>
+      <a href="#video"><span class="it">VIDEO</span><span class="en">VIDEOS</span></a>
+      <a href="#news"><span class="it">NEWS</span><span class="en">NEWS</span></a>
+      <a href="#gallery"><span class="it">GALLERIA</span><span class="en">GALLERY</span></a>
+      <a href="#contact"><span class="it">CONTATTI</span><span class="en">CONTACT</span></a>
     </div>
     <div class="nav-right">
       <div class="lang-buttons">
-        <button id="btn-it" class="active" onclick="showLanguage('it')">IT</button>
-        <button id="btn-en" onclick="showLanguage('en')">EN</button>
+        <button id="btn-it" class="active" type="button" onclick="showLanguage('it')">IT</button>
+        <button id="btn-en" type="button" onclick="showLanguage('en')">EN</button>
       </div>
-      <button class="hamburger" id="hamburger" aria-label="Apri menu" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
+      <button class="hamburger" id="hamburger" aria-label="Apri menu" aria-expanded="false" type="button">
+        <span></span><span></span><span></span>
       </button>
     </div>
   </nav>
   <!-- HERO -->
   <section class="hero" id="home">
     <div class="hero-content">
-      <div class="hero-kicker">
-        Bass Player · Composer · Musician
-      </div>
+      <div class="hero-kicker">Bass Player · Composer · Musician</div>
       <h1>Marco Palumbo</h1>
       <div class="hero-line"></div>
       <div class="it">
@@ -696,14 +668,10 @@ body.lang-en .it {
       </div>
       <div class="bio en">
         <p>
-          Marco Palumbo, born in 2002. Fascinated by music since childhood, he fell in love with the bass guitar during middle school and decided to deepen his
-          studies by taking lessons under the guidance of Maestro Valerio Bruno, a.k.a. Combass, bassist/producer of Après La Classe and a renowned session musician.
-          He studied with him for 4 years, analyzing all aspects of the instrument and exploring all musical genres: Pop, Rock, Reggae, Jazz, Blues, Motown, etc.
+          Marco Palumbo, born in 2002. Fascinated by music since childhood, he fell in love with the bass guitar during middle school and decided to deepen his studies by taking lessons under the guidance of Maestro Valerio Bruno, a.k.a. Combass, bassist/producer of Après La Classe and a renowned session musician. He studied with him for 4 years, analyzing all aspects of the instrument and exploring all musical genres: Pop, Rock, Reggae, Jazz, Blues, Motown, etc.
         </p>
         <p>
-          Over the years, he expanded his musical knowledge and collaborated with numerous colleagues and artistic groups.
-          In 2020, he joined the Locomotive Jazz Festival, performing on several occasions and opening concerts for renowned artists such as Simona Molinari.
-          He also had the opportunity to travel abroad and perform in France, meet artists, and broaden his cultural horizons.
+          Over the years, he expanded his musical knowledge and collaborated with numerous colleagues and artistic groups. In 2020, he joined the Locomotive Jazz Festival, performing on several occasions and opening concerts for renowned artists such as Simona Molinari. He also had the opportunity to travel abroad and perform in France, meet artists, and broaden his cultural horizons.
         </p>
         <p>
           In 2021, he participated in Battiti Live, broadcast on Italia1, as Tancredi's bassist. That same year, he joined Kamafei, a historic Salento group that combines folk music with modern instruments. With them, he toured Italy, performing in the squares and participating in the annual stages of the Notte della Taranta Festival.
@@ -727,16 +695,13 @@ body.lang-en .it {
           He currently attends the "Nino Rota" Conservatory in Monopoli and studies with Maestro Mario Guarini, a musician with an enviable career and Claudio Baglioni's current bassist.
         </p>
         <p>
-          His commitment and work with the numerous groups he collaborates with, from original songs to covers, is constantly evolving.
-          At the end of 2024, he recorded the musical "Polo Nord," with over twenty songs, for Mind Production, which will tour several Italian theaters and cinemas.
+          His commitment and work with the numerous groups he collaborates with, from original songs to covers, is constantly evolving. At the end of 2024, he recorded the musical "Polo Nord," with over twenty songs, for Mind Production, which will tour several Italian theaters and cinemas.
         </p>
         <p>
-          In 2025, he continued to make his mark among local musicians, attracting the attention of several local artists who involved him in their projects, such as Frank Bramato's original project.
-          He took part in the recording of "Paradiso Di Notte" by La Sottoscritta, which also featured Mylious Johnson.
+          In 2025, he continued to make his mark among local musicians, attracting the attention of several local artists who involved him in their projects, such as Frank Bramato's original project. He took part in the recording of "Paradiso Di Notte" by La Sottoscritta, which also featured Mylious Johnson.
         </p>
         <p>
-          He has the opportunity to record in various recording studios.
-          He performs live and records with Dalila Spagnolo and Francesco Massa, a promising singer-songwriter from Nardò (LE), Italy.
+          He has the opportunity to record in various recording studios. He performs live and records with Dalila Spagnolo and Francesco Massa, a promising singer-songwriter from Nardò (LE), Italy.
         </p>
         <p>
           Alongside his experience and live career, he continues to develop his media presence by working extensively on social media. This has brought him to the attention of companies that support him through collaborations. Among them is Moises, a world-renowned application.
@@ -747,45 +712,37 @@ body.lang-en .it {
       </div>
     </div>
   </section>
-  <!-- VIDEO: IN AGGIORNAMENTO -->
+  <!-- VIDEO -->
   <section class="section placeholder-section" id="video">
     <div class="placeholder-content">
       <div class="it">
         <div class="eyebrow">Live · Studio · Performance</div>
         <h2>Video</h2>
         <div class="placeholder-message">In aggiornamento</div>
-        <p class="placeholder-description">
-          Presto saranno disponibili nuovi contenuti video.
-        </p>
+        <p class="placeholder-description">Presto saranno disponibili nuovi contenuti video.</p>
       </div>
       <div class="en">
         <div class="eyebrow">Live · Studio · Performance</div>
         <h2>Videos</h2>
         <div class="placeholder-message">Coming soon</div>
-        <p class="placeholder-description">
-          New video content will be available soon.
-        </p>
+        <p class="placeholder-description">New video content will be available soon.</p>
       </div>
     </div>
   </section>
-  <!-- NEWS: IN AGGIORNAMENTO -->
+  <!-- NEWS -->
   <section class="section placeholder-section" id="news">
     <div class="placeholder-content">
       <div class="it">
         <div class="eyebrow">Novità · Progetti · Collaborazioni</div>
         <h2>News</h2>
         <div class="placeholder-message">In aggiornamento</div>
-        <p class="placeholder-description">
-          Presto saranno disponibili aggiornamenti e novità.
-        </p>
+        <p class="placeholder-description">Presto saranno disponibili aggiornamenti e novità.</p>
       </div>
       <div class="en">
         <div class="eyebrow">Updates · Projects · Collaborations</div>
         <h2>News</h2>
         <div class="placeholder-message">Coming soon</div>
-        <p class="placeholder-description">
-          Updates and news will be available soon.
-        </p>
+        <p class="placeholder-description">Updates and news will be available soon.</p>
       </div>
     </div>
   </section>
@@ -847,14 +804,14 @@ body.lang-en .it {
       </a>
     </div>
     <div class="gallery-button-wrap">
-      <button class="outline-button" id="toggle-gallery">
+      <button class="outline-button" id="toggle-gallery" type="button">
         Mostra tutta la galleria
       </button>
     </div>
   </section>
   <!-- LIGHTBOX -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Immagine ingrandita">
-    <button class="lightbox-close" id="lightbox-close" aria-label="Chiudi immagine">&times;</button>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Chiudi immagine" type="button">&times;</button>
     <img id="lightbox-image" src="" alt="Foto ingrandita">
   </div>
   <!-- CONTATTI -->
@@ -939,91 +896,92 @@ body.lang-en .it {
   </footer>
   <!-- JAVASCRIPT -->
   <script>
-    // CAMBIO LINGUA
-    function showLanguage(lang) {
-      document.documentElement.lang = lang;
-      document.querySelectorAll('.it').forEach(element => {
-        element.style.display = lang === 'it' ? '' : 'none';
+    document.addEventListener('DOMContentLoaded', function () {
+      // CAMBIO LINGUA
+      function showLanguage(lang) {
+        if (lang !== 'it' && lang !== 'en') {
+          lang = 'it';
+        }
+        document.documentElement.lang = lang;
+        document.getElementById('btn-it').classList.toggle('active', lang === 'it');
+        document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+        try {
+          localStorage.setItem('preferred-language', lang);
+        } catch (error) {
+          // Il sito funziona anche senza localStorage.
+        }
+        updateGalleryButton();
+      }
+      // Rende la funzione disponibile ai pulsanti HTML
+      window.showLanguage = showLanguage;
+      // MENU MOBILE
+      const hamburger = document.getElementById('hamburger');
+      const navMenu = document.getElementById('nav-menu');
+      hamburger.addEventListener('click', function () {
+        const isOpen = navMenu.classList.toggle('show');
+        hamburger.setAttribute('aria-expanded', isOpen);
       });
-      document.querySelectorAll('.en').forEach(element => {
-        element.style.display = lang === 'en' ? '' : 'none';
+      document.querySelectorAll('.nav-center a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          navMenu.classList.remove('show');
+          hamburger.setAttribute('aria-expanded', 'false');
+        });
       });
-      document.getElementById('btn-it').classList.toggle('active', lang === 'it');
-      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      // GALLERIA ESPANDIBILE
+      const galleryGrid = document.getElementById('gallery-grid');
+      const galleryButton = document.getElementById('toggle-gallery');
+      function updateGalleryButton() {
+        const expanded = !galleryGrid.classList.contains('gallery-collapsed');
+        const lang = document.documentElement.lang;
+        galleryButton.textContent = lang === 'it'
+          ? (expanded ? 'Riduci galleria' : 'Mostra tutta la galleria')
+          : (expanded ? 'Show less' : 'Show full gallery');
+      }
+      galleryButton.addEventListener('click', function () {
+        galleryGrid.classList.toggle('gallery-collapsed');
+        updateGalleryButton();
+      });
+      // LIGHTBOX
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImage = document.getElementById('lightbox-image');
+      const lightboxClose = document.getElementById('lightbox-close');
+      document.querySelectorAll('.gallery-item').forEach(function (item) {
+        item.addEventListener('click', function (event) {
+          event.preventDefault();
+          const image = item.querySelector('img');
+          lightboxImage.src = image.src;
+          lightboxImage.alt = image.alt;
+          lightbox.classList.add('open');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        lightboxImage.src = '';
+        document.body.style.overflow = '';
+      }
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function (event) {
+        if (event.target === lightbox) {
+          closeLightbox();
+        }
+      });
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape') {
+          closeLightbox();
+        }
+      });
+      // ANNO AUTOMATICO
+      document.getElementById('year').textContent = new Date().getFullYear();
+      // LINGUA INIZIALE
+      let savedLanguage = 'it';
       try {
-        localStorage.setItem('preferred-language', lang);
+        savedLanguage = localStorage.getItem('preferred-language') || 'it';
       } catch (error) {
-        // Il sito funziona anche se localStorage non è disponibile.
+        savedLanguage = 'it';
       }
-      updateGalleryButton();
-    }
-    // MENU MOBILE
-    const hamburger = document.getElementById('hamburger');
-    const navMenu = document.getElementById('nav-menu');
-    hamburger.addEventListener('click', () => {
-      const isOpen = navMenu.classList.toggle('show');
-      hamburger.setAttribute('aria-expanded', isOpen);
+      showLanguage(savedLanguage);
     });
-    document.querySelectorAll('.nav-center a').forEach(link => {
-      link.addEventListener('click', () => {
-        navMenu.classList.remove('show');
-        hamburger.setAttribute('aria-expanded', 'false');
-      });
-    });
-    // GALLERIA ESPANDIBILE
-    const galleryGrid = document.getElementById('gallery-grid');
-    const galleryButton = document.getElementById('toggle-gallery');
-    function updateGalleryButton() {
-      const expanded = !galleryGrid.classList.contains('gallery-collapsed');
-      const lang = document.documentElement.lang;
-      galleryButton.textContent = lang === 'it'
-        ? (expanded ? 'Riduci galleria' : 'Mostra tutta la galleria')
-        : (expanded ? 'Show less' : 'Show full gallery');
-    }
-    galleryButton.addEventListener('click', () => {
-      galleryGrid.classList.toggle('gallery-collapsed');
-      updateGalleryButton();
-    });
-    // INGRANDIMENTO FOTO SENZA CAMBIARE PAGINA
-    const lightbox = document.getElementById('lightbox');
-    const lightboxImage = document.getElementById('lightbox-image');
-    const lightboxClose = document.getElementById('lightbox-close');
-    document.querySelectorAll('.gallery-item').forEach(item => {
-      item.addEventListener('click', event => {
-        event.preventDefault();
-        const image = item.querySelector('img');
-        lightboxImage.src = image.src;
-        lightboxImage.alt = image.alt;
-        lightbox.classList.add('open');
-        document.body.style.overflow = 'hidden';
-      });
-    });
-    function closeLightbox() {
-      lightbox.classList.remove('open');
-      lightboxImage.src = '';
-      document.body.style.overflow = '';
-    }
-    lightboxClose.addEventListener('click', closeLightbox);
-    lightbox.addEventListener('click', event => {
-      if (event.target === lightbox) {
-        closeLightbox();
-      }
-    });
-    document.addEventListener('keydown', event => {
-      if (event.key === 'Escape') {
-        closeLightbox();
-      }
-    });
-    // ANNO AUTOMATICO
-    document.getElementById('year').textContent = new Date().getFullYear();
-    // LINGUA INIZIALE
-    let savedLanguage = 'it';
-    try {
-      savedLanguage = localStorage.getItem('preferred-language') || 'it';
-    } catch (error) {
-      savedLanguage = 'it';
-    }
-    showLanguage(savedLanguage);
   </script>
 </body>
 </html>
